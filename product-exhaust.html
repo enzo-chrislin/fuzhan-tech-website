@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>高效能負壓排風機 | 產品系列 - 福站節能科技</title>
+  <meta name="description" content="大風量快速抽出室內熱氣、粉塵與異味，適用於工廠車間、溫室與畜牧場域。" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+
+    :root {
+      --primary: #1B3B45;
+      --primary-light: #28525F;
+      --accent: #2FA4A9;
+      --accent-hover: #24888C;
+      --bg-light: #F4F7F8;
+      --bg-white: #FFFFFF;
+      --text-dark: #1E293B;
+      --text-muted: #526371;
+      --border: #DCE5E8;
+      --radius: 12px;
+      --shadow: 0 10px 30px rgba(27, 59, 69, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-dark);
+      background-color: var(--bg-white);
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header & Navigation */
+    header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      background: rgba(27, 59, 69, 0.96);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    }
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.25rem; letter-spacing: 0.04em; }
+    .brand-logo {
+      width: 38px; height: 38px; border-radius: 8px;
+      background: linear-gradient(135deg, #4CC9F0 0%, #2FA4A9 50%, #52B788 100%);
+      display: grid; place-items: center; font-weight: 900; font-size: 1rem; color: #0F252C;
+      transform: rotate(45deg);
+    }
+    .brand-logo span { transform: rotate(-45deg); }
+    .nav-links { display: flex; align-items: center; gap: 28px; font-size: 0.96rem; font-weight: 500; }
+    .nav-links a { position: relative; padding: 6px 0; transition: color 0.2s; }
+    .nav-links a:hover { color: #7CE0E3; }
+    .nav-cta { background: var(--accent); color: #fff !important; padding: 8px 18px !important; border-radius: 6px; transition: background 0.2s !important; }
+    .nav-cta:hover { background: var(--accent-hover); }
+    .menu-toggle { display: none; background: none; border: none; color: #fff; font-size: 1.7rem; cursor: pointer; }
+
+    /* Nav Dropdown */
+    .nav-dropdown { position: relative; }
+    .nav-dropdown-menu {
+      display: none; position: absolute; top: 100%; left: 0; min-width: 210px;
+      background: #1B3B45; border-radius: 8px; padding: 8px 0;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2); z-index: 1001;
+    }
+    .nav-dropdown-menu a { display: block; padding: 10px 18px; font-size: 0.92rem; color: #fff; white-space: nowrap; }
+    .nav-dropdown-menu a:hover { background: rgba(47, 164, 169, 0.25); color: #7CE0E3; }
+    .nav-dropdown:hover .nav-dropdown-menu,
+    .nav-dropdown:focus-within .nav-dropdown-menu { display: block; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 13px 28px; border-radius: 8px; font-weight: 700; font-size: 1rem;
+      transition: all 0.2s ease; cursor: pointer; border: none;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); }
+    .btn-outline { background: transparent; color: #fff; border: 1.5px solid rgba(255, 255, 255, 0.65); }
+    .btn-outline:hover { background: rgba(255, 255, 255, 0.12); }
+    .btn-sm { padding: 8px 18px; font-size: 0.9rem; }
+
+    /* Footer */
+    footer { background: #132A31; color: #D2E2E7; padding: 56px 0 28px; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 32px; margin-bottom: 36px; }
+    .footer-brand { color: #fff; font-size: 1.2rem; font-weight: 700; margin-bottom: 12px; }
+    footer h4 { color: #fff; font-size: 1rem; margin-bottom: 14px; }
+    footer li { margin-bottom: 8px; font-size: 0.92rem; }
+    footer a:hover { color: #7CE0E3; }
+    .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 20px; text-align: center; font-size: 0.86rem; color: #9FB5BC; }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .footer-grid { grid-template-columns: 1fr; }
+      .nav-links {
+        position: fixed; top: 76px; left: 0; width: 100%; background: var(--primary);
+        flex-direction: column; padding: 24px 0; gap: 18px; display: none;
+      }
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: block; }
+      .nav-dropdown-menu { position: static; box-shadow: none; background: rgba(0, 0, 0, 0.15); padding: 4px 0; text-align: center; }
+    }
+
+    /* Product Detail Page Styles */
+    .product-hero {
+      padding: 136px 0 72px;
+      background: linear-gradient(135deg, #1B3B45 0%, #28525F 60%, #2FA4A9 100%);
+      color: #fff;
+    }
+    .breadcrumb { font-size: 0.9rem; color: #C5E8EA; margin-bottom: 20px; }
+    .breadcrumb a:hover { color: #fff; text-decoration: underline; }
+    .product-badge {
+      display: inline-block; background: rgba(255,255,255,0.16); border: 1px solid rgba(255,255,255,0.35);
+      padding: 5px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; margin-bottom: 16px;
+    }
+    .product-hero h1 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); font-weight: 900; margin-bottom: 14px; }
+    .product-hero p { font-size: 1.08rem; color: #E2ECEF; max-width: 720px; margin-bottom: 28px; }
+
+    .detail-section { padding: 72px 0; }
+    .detail-section.alt { background: var(--bg-light); }
+    .detail-title { font-size: 1.5rem; color: var(--primary); margin-bottom: 20px; font-weight: 700; }
+    .overview-box {
+      background: var(--bg-white); border-left: 5px solid var(--accent);
+      padding: 28px 32px; border-radius: var(--radius); box-shadow: var(--shadow);
+      font-size: 1.02rem; color: var(--text-dark);
+    }
+    .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+    .feature-card {
+      background: var(--bg-white); border: 1px solid var(--border);
+      border-radius: var(--radius); padding: 26px 22px; box-shadow: var(--shadow);
+    }
+    .feature-card h3 { color: var(--primary); font-size: 1.12rem; margin-bottom: 8px; }
+    .feature-card p { color: var(--text-muted); font-size: 0.94rem; }
+
+    .spec-table { width: 100%; border-collapse: collapse; background: var(--bg-white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
+    .spec-table th, .spec-table td { padding: 16px 22px; text-align: left; border-bottom: 1px solid var(--border); font-size: 0.96rem; }
+    .spec-table th { width: 28%; background: #EEF4F6; color: var(--primary); font-weight: 700; }
+    .spec-table tr:last-child th, .spec-table tr:last-child td { border-bottom: none; }
+
+    .app-pills { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 12px; }
+    .app-pill {
+      background: rgba(47, 164, 169, 0.14); color: var(--primary);
+      font-weight: 700; padding: 8px 20px; border-radius: 999px; font-size: 0.94rem;
+    }
+
+    .cta-box {
+      background: var(--primary); color: #fff; border-radius: var(--radius);
+      padding: 44px 36px; text-align: center;
+    }
+    .cta-box h2 { font-size: 1.65rem; margin-bottom: 12px; }
+    .cta-box p { color: #D2E2E7; max-width: 600px; margin: 0 auto 24px; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html#home" class="brand">
+        <div class="brand-logo"><span>FZ</span></div>
+        <span>福站節能科技</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html#home">首頁</a>
+        <a href="index.html#about">關於我們</a>
+        <a href="index.html#applications">應用場域</a>
+        <a href="index.html#solutions">解決方案</a>
+        <div class="nav-dropdown">
+          <a href="index.html#products">產品系列 ▾</a>
+          <div class="nav-dropdown-menu">
+            <a href="product-hvls.html">HVLS 工業大吊扇</a>
+            <a href="product-exhaust.html">高效能負壓排風機</a>
+            <a href="product-cooling.html">環保冷風機與水簾系統</a>
+            <a href="product-control.html">智能溫濕度聯動控制箱</a>
+          </div>
+        </div>
+        <a href="index.html#news">新聞中心</a>
+        <a href="index.html#contact" class="nav-cta">線上諮詢</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="product-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html#home">首頁</a> &nbsp;/&nbsp; <a href="index.html#products">產品系列</a> &nbsp;/&nbsp; <span>高效能負壓排風機</span>
+      </div>
+      <div class="product-badge">EXHAUST 負壓風機</div>
+      <h1>高效能負壓排風機</h1>
+      <p>大風量快速抽出室內熱氣、粉塵與異味，適用於工廠車間、溫室與畜牧場域。</p>
+      <div style="display:flex; flex-wrap:wrap; gap:14px;">
+        <a href="index.html#contact" class="btn btn-primary">預約此產品評估 / 報價</a>
+        <a href="index.html#products" class="btn btn-outline">返回全部產品</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">產品簡介</h2>
+      <div class="overview-box">
+        負壓排風系統利用空氣對流原理，將廠房內累積的機台廢熱、悶熱氣體、異味與粉塵強制排出室外，同時在室內形成微負壓，讓室外新鮮空氣從另一側進氣口或水簾牆自然補入，達到快速換氣的效果。
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section alt">
+    <div class="container">
+      <h2 class="detail-title">核心特色與效益</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <h3>超大排風量</h3>
+          <p>迅速置換室內悶熱空氣，有效降低屋頂與工作區熱積聚。</p>
+        </div>
+        <div class="feature-card">
+          <h3>耐用防腐結構</h3>
+          <p>可依現場濕度與腐蝕環境選擇鍍鋅板或玻璃鋼（FRP）機殼。</p>
+        </div>
+        <div class="feature-card">
+          <h3>自動百葉防護</h3>
+          <p>停機時百葉自動閉合，防止雨水、蚊蟲與灰塵倒灌。</p>
+        </div>
+        <div class="feature-card">
+          <h3>搭配彈性高</h3>
+          <p>可與降溫水簾牆組成完整負壓水簾通風降溫系統。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section">
+    <div class="container">
+      <h2 class="detail-title">規格重點（可依現場條件客製規劃）</h2>
+      <table class="spec-table">
+        <tbody>
+          <tr>
+            <th>驅動方式</th>
+            <td>皮帶式 / 直驅式（依風量與噪音需求規劃）</td>
+          </tr>
+          <tr>
+            <th>機殼材質</th>
+            <td>鍍鋅鋼板 / 玻璃鋼（FRP）可選</td>
+          </tr>
+          <tr>
+            <th>安裝位置</th>
+            <td>側牆、山牆或屋頂排風口配置</td>
+          </tr>
+          <tr>
+            <th>電壓規格</th>
+            <td>支援工業用電規格（客製確認）</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-size:0.86rem; color:var(--text-muted); margin-top:12px;">※ 以上為一般規劃參考，實際機型尺寸與數量將依現場樓高、面積與熱源條件由專人評估配置。</p>
+
+      <h2 class="detail-title" style="margin-top:48px;">推薦適用場域</h2>
+      <div class="app-pills">
+        <span class="app-pill">工廠車間</span> <span class="app-pill">溫室農業</span> <span class="app-pill">畜牧場域</span> <span class="app-pill">倉儲物流</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="detail-section alt">
+    <div class="container">
+      <div class="cta-box">
+        <h2>不確定現場適合哪一種配置？</h2>
+        <p>歡迎告訴我們您的空間坪數、樓高與目前遇到的悶熱問題，福站節能科技團隊將為您免費規劃合適的解決方案。</p>
+        <a href="index.html#contact" class="btn btn-primary">前往線上諮詢</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">福站節能科技</div>
+          <p style="font-size:0.92rem; line-height:1.7;">專業的規劃 ＋ 正確的產品 ＝ 有效果的解決方案。專注於工廠車間、倉儲、溫室、畜牧場域與活動會場的整廠通風節能規劃。</p>
+        </div>
+        <div>
+          <h4>產品系列</h4>
+          <ul>
+            <li><a href="product-hvls.html">HVLS 工業大吊扇</a></li>
+            <li><a href="product-exhaust.html">高效能負壓排風機</a></li>
+            <li><a href="product-cooling.html">環保冷風機與水簾系統</a></li>
+            <li><a href="product-control.html">智能溫濕度聯動控制箱</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>線上服務</h4>
+          <ul>
+            <li><a href="index.html#contact">線上諮詢</a></li>
+            <li><a href="index.html#news">新聞中心</a></li>
+            <li><a href="https://fuzhan-tech.com/">fuzhan-tech.com</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>聯絡我們</h4>
+          <ul>
+            <li>上海 +86-137-6471-3456</li>
+            <li>信箱：sales@enzo.com.tw</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 福站節能科技 (fuzhan-tech.com). All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+      });
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+        });
+      });
+    }
+  </script>
+</body>
+</html>
