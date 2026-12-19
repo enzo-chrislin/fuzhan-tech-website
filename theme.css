@@ -18,6 +18,8 @@ section,
 .spec-table td,
 .company-card,
 .combo-card,
+.sector-card,
+.prep-box,
 .cta-box,
 .formula-box,
 .filter-btn,
@@ -32,6 +34,10 @@ section,
 .nav-links {
   margin-left: auto;
   margin-right: 18px;
+}
+
+.nav-links a.active {
+  color: #7CE0E3;
 }
 
 .header-controls {
@@ -174,6 +180,9 @@ html[data-theme="dark"] .detail-title,
 html[data-theme="dark"] .feature-card h3,
 html[data-theme="dark"] .company-card h3,
 html[data-theme="dark"] .combo-card h3,
+html[data-theme="dark"] .sector-top h3,
+html[data-theme="dark"] .prep-box h3,
+html[data-theme="dark"] .form-box h2,
 html[data-theme="dark"] .formula-box {
   color: #EAF5F7;
 }
@@ -190,6 +199,8 @@ html[data-theme="dark"] .feature-card,
 html[data-theme="dark"] .spec-table,
 html[data-theme="dark"] .company-card,
 html[data-theme="dark"] .combo-card,
+html[data-theme="dark"] .sector-card,
+html[data-theme="dark"] .prep-box,
 html[data-theme="dark"] .formula-box {
   background: #152931;
   border-color: var(--border);

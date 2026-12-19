@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>線上諮詢 | 福站節能科技 - 免費現場評估與整廠通風規劃</title>
+  <meta name="description" content="聯絡福站節能科技預約免費現場評估與線上諮詢，提供傳產工廠、科技半導體廠房與倉儲物流的整廠通風降溫規劃服務。" />
+  <meta property="og:title" content="線上諮詢 | 福站節能科技" />
+  <meta property="og:description" content="告訴我們您的場域類型、坪數與通風降溫需求，由福站節能科技專人儘快與您聯繫規劃。" />
+  <meta property="og:url" content="https://fuzhan-tech.com/contact.html" />
+  <meta property="og:type" content="website" />
+  <link rel="canonical" href="https://fuzhan-tech.com/contact.html" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('fuzhan-theme');
+        var theme = (saved === 'dark' || saved === 'light')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+
+    :root {
+      --primary: #1B3B45;
+      --primary-light: #28525F;
+      --accent: #2FA4A9;
+      --accent-hover: #24888C;
+      --bg-light: #F4F7F8;
+      --bg-white: #FFFFFF;
+      --text-dark: #1E293B;
+      --text-muted: #526371;
+      --border: #DCE5E8;
+      --radius: 12px;
+      --shadow: 0 10px 30px rgba(27, 59, 69, 0.08);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Noto Sans TC', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--text-dark);
+      background-color: var(--bg-white);
+      line-height: 1.7;
+    }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+    /* Header & Navigation */
+    header {
+      position: fixed;
+      top: 0; left: 0; width: 100%;
+      background: rgba(27, 59, 69, 0.96);
+      backdrop-filter: blur(8px);
+      color: #fff;
+      z-index: 1000;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+    }
+    .nav-wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.25rem; letter-spacing: 0.04em; }
+    .brand-logo {
+      width: 38px; height: 38px; border-radius: 8px;
+      background: linear-gradient(135deg, #4CC9F0 0%, #2FA4A9 50%, #52B788 100%);
+      display: grid; place-items: center; font-weight: 900; font-size: 1rem; color: #0F252C;
+      transform: rotate(45deg);
+    }
+    .brand-logo span { transform: rotate(-45deg); }
+    .nav-links { display: flex; align-items: center; gap: 28px; font-size: 0.96rem; font-weight: 500; }
+    .nav-links a { position: relative; padding: 6px 0; transition: color 0.2s; }
+    .nav-links a:hover, .nav-links a.active { color: #7CE0E3; }
+    .nav-cta { background: var(--accent); color: #fff !important; padding: 8px 18px !important; border-radius: 6px; transition: background 0.2s !important; }
+    .nav-cta:hover { background: var(--accent-hover); }
+    .menu-toggle { display: none; background: none; border: none; color: #fff; font-size: 1.7rem; cursor: pointer; }
+
+    /* Nav Dropdown */
+    .nav-dropdown { position: relative; }
+    .nav-dropdown-menu {
+      display: none; position: absolute; top: 100%; left: 0; min-width: 210px;
+      background: #1B3B45; border-radius: 8px; padding: 8px 0;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2); z-index: 1001;
+    }
+    .nav-dropdown-menu a { display: block; padding: 10px 18px; font-size: 0.92rem; color: #fff; white-space: nowrap; }
+    .nav-dropdown-menu a:hover { background: rgba(47, 164, 169, 0.25); color: #7CE0E3; }
+    .nav-dropdown:hover .nav-dropdown-menu,
+    .nav-dropdown:focus-within .nav-dropdown-menu { display: block; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 13px 28px; border-radius: 8px; font-weight: 700; font-size: 1rem;
+      transition: all 0.2s ease; cursor: pointer; border: none;
+    }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-primary:hover { background: var(--accent-hover); transform: translateY(-2px); }
+
+    /* Footer */
+    footer { background: #132A31; color: #D2E2E7; padding: 56px 0 28px; }
+    .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 32px; margin-bottom: 36px; }
+    .footer-brand { color: #fff; font-size: 1.2rem; font-weight: 700; margin-bottom: 12px; }
+    footer h4 { color: #fff; font-size: 1rem; margin-bottom: 14px; }
+    footer li { margin-bottom: 8px; font-size: 0.92rem; }
+    footer a:hover { color: #7CE0E3; }
+    .footer-bottom { border-top: 1px solid rgba(255, 255, 255, 0.12); padding-top: 20px; text-align: center; font-size: 0.86rem; color: #9FB5BC; }
+
+    /* Page Hero */
+    .page-hero {
+      padding: 136px 0 72px;
+      background:
+        linear-gradient(125deg, rgba(16, 40, 48, 0.94) 0%, rgba(27, 59, 69, 0.88) 55%, rgba(47, 164, 169, 0.85) 100%),
+        #16333C;
+      color: #fff;
+    }
+    .breadcrumb { font-size: 0.9rem; color: #C5E8EA; margin-bottom: 20px; }
+    .breadcrumb a:hover { color: #fff; text-decoration: underline; }
+    .page-badge {
+      display: inline-block; background: rgba(255, 255, 255, 0.16); border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 5px 14px; border-radius: 999px; font-size: 0.85rem; font-weight: 700; margin-bottom: 16px;
+    }
+    .page-hero h1 { font-size: clamp(1.9rem, 3.8vw, 2.75rem); font-weight: 900; margin-bottom: 16px; line-height: 1.3; }
+    .page-hero p { font-size: 1.08rem; color: #E2ECEF; max-width: 740px; }
+
+    /* Contact Section */
+    .detail-section { padding: 76px 0; }
+    .contact-wrap { display: grid; grid-template-columns: 1fr 1.35fr; gap: 40px; align-items: start; }
+    .contact-side { display: flex; flex-direction: column; gap: 24px; }
+    .contact-info-box { background: var(--primary); color: #fff; border-radius: var(--radius); padding: 36px 30px; }
+    .contact-info-box h2 { font-size: 1.4rem; margin-bottom: 14px; }
+    .contact-info-box p { color: #D2E2E7; margin-bottom: 24px; font-size: 0.96rem; }
+    .info-item { margin-bottom: 18px; font-size: 0.96rem; }
+    .info-item:last-child { margin-bottom: 0; }
+    .info-item strong { display: block; color: #7CE0E3; font-size: 0.85rem; margin-bottom: 2px; }
+
+    .prep-box {
+      background: var(--bg-light); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 26px 26px; box-shadow: var(--shadow);
+    }
+    .prep-box h3 { color: var(--primary); font-size: 1.12rem; margin-bottom: 12px; }
+    .prep-box li { font-size: 0.92rem; color: var(--text-muted); padding: 4px 0 4px 18px; position: relative; }
+    .prep-box li::before { content: "✓"; color: var(--accent); font-weight: 900; position: absolute; left: 0; }
+
+    .form-box { background: var(--bg-white); border: 1px solid var(--border); border-radius: var(--radius); padding: 36px; box-shadow: var(--shadow); }
+    .form-box h2 { font-size: 1.35rem; color: var(--primary); margin-bottom: 6px; }
+    .form-intro { font-size: 0.94rem; color: var(--text-muted); margin-bottom: 24px; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .form-group { margin-bottom: 18px; }
+    .form-group label { display: block; font-size: 0.92rem; font-weight: 700; color: var(--primary); margin-bottom: 6px; }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%; padding: 11px 14px; border: 1px solid var(--border); border-radius: 8px;
+      font-family: inherit; font-size: 0.96rem; color: var(--text-dark); transition: border-color 0.2s;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus { outline: none; border-color: var(--accent); }
+    .form-note { font-size: 0.85rem; color: var(--text-muted); margin-top: 10px; }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .footer-grid, .contact-wrap, .form-row { grid-template-columns: 1fr; }
+      .nav-links {
+        position: fixed; top: 76px; left: 0; width: 100%; background: var(--primary);
+        flex-direction: column; padding: 24px 0; gap: 18px; display: none;
+      }
+      .nav-links.open { display: flex; }
+      .menu-toggle { display: block; }
+      .nav-dropdown-menu { position: static; box-shadow: none; background: rgba(0, 0, 0, 0.15); padding: 4px 0; text-align: center; }
+    }
+  </style>
+  <link rel="stylesheet" href="theme.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">
+        <div class="brand-logo"><span>FZ</span></div>
+        <span>福站節能科技</span>
+      </a>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">首頁</a>
+        <a href="about.html">關於我們</a>
+        <a href="applications.html">應用場域</a>
+        <a href="solutions.html">解決方案</a>
+        <div class="nav-dropdown">
+          <a href="products.html">產品系列 ▾</a>
+          <div class="nav-dropdown-menu">
+            <a href="product-hvls.html">HVLS 工業大吊扇</a>
+            <a href="product-exhaust.html">高效能負壓排風機</a>
+            <a href="product-cooling.html">環保冷風機與水簾系統</a>
+            <a href="product-control.html">智能溫濕度聯動控制箱</a>
+          </div>
+        </div>
+        <a href="contact.html" class="nav-cta active">線上諮詢</a>
+      </nav>
+      <div class="header-controls">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換為夜晚模式" aria-pressed="false">
+          <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+          <span class="theme-toggle-label">夜晚</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">首頁</a> &nbsp;/&nbsp; <span>線上諮詢</span>
+      </div>
+      <div class="page-badge">ONLINE INQUIRY｜免費現場評估</div>
+      <h1>聯絡福站節能科技</h1>
+      <p>無論是新建廠房通風規劃、既有車間悶熱改善，或設備選型評估，歡迎填寫表單或透過下方方式聯繫我們，專人將儘快與您接洽。</p>
+    </div>
+  </section>
+
+  <!-- Contact Form & Info -->
+  <section class="detail-section">
+    <div class="container contact-wrap">
+      <div class="contact-side">
+        <div class="contact-info-box">
+          <h2>直接聯繫我們</h2>
+          <p>提供傳產工廠、科技半導體廠房、倉儲物流及各類大型空間的專業整廠通風節能規劃與現場評估服務。</p>
+          <div class="info-item"><strong>官方網站</strong>https://fuzhan-tech.com/</div>
+          <div class="info-item"><strong>聯絡信箱</strong>sales@enzo.com.tw</div>
+          <div class="info-item"><strong>上海聯絡電話</strong>+86-137-6471-3456</div>
+          <div class="info-item"><strong>服務項目</strong>整廠通風解決方案 / 現場勘查評估 / 設備選型報價</div>
+        </div>
+
+        <div class="prep-box">
+          <h3>建議提供的場域資訊（加速評估）</h3>
+          <ul>
+            <li>廠房或空間大致坪數、長寬與屋頂樓高</li>
+            <li>產業別與現場主要熱源（如機台、照明、日曬屋頂）</li>
+            <li>門窗與既有機組開口位置或現場照片</li>
+            <li>期望改善的區域與預計施工時程</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="form-box">
+        <h2>填寫線上諮詢表單</h2>
+        <p class="form-intro">標示 * 為必填欄位，送出後我們將由專人儘快回覆。</p>
+        <form action="https://api.web3forms.com/submit" method="POST">
+          <input type="hidden" name="access_key" value="93a37ca2-1398-43af-99b0-cfa69783ec1f" />
+          <input type="hidden" name="subject" value="【福站節能科技官網】收到新的線上諮詢" />
+          <input type="hidden" name="from_name" value="福站節能科技官網表單" />
+          <input type="hidden" name="redirect" value="https://fuzhan-tech.com/contact.html" />
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">姓名 *</label>
+              <input type="text" id="name" name="姓名" placeholder="請輸入您的姓名" required />
+            </div>
+            <div class="form-group">
+              <label for="company">公司 / 單位名稱</label>
+              <input type="text" id="company" name="公司名稱" placeholder="請輸入公司或場域單位" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">聯絡電話 *</label>
+              <input type="tel" id="phone" name="聯絡電話" placeholder="請輸入手機或市話" required />
+            </div>
+            <div class="form-group">
+              <label for="email">電子信箱 *</label>
+              <input type="email" id="email" name="電子信箱" placeholder="example@company.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="area">應用場域類型</label>
+            <select id="area" name="應用場域">
+              <option value="傳統產業工廠車間">傳統產業工廠車間</option>
+              <option value="科技與半導體相關產業廠房">科技與半導體相關產業廠房</option>
+              <option value="倉儲物流">倉儲物流</option>
+              <option value="溫室農業">溫室農業</option>
+              <option value="畜牧場域">畜牧場域</option>
+              <option value="活動會場">活動會場</option>
+              <option value="其他">其他</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="solution">需求解決方案</label>
+            <select id="solution" name="需求解決方案">
+              <option value="整廠通風解決方案">整廠通風解決方案</option>
+              <option value="降溫與空氣循環規劃">降溫與空氣循環規劃</option>
+              <option value="排熱與換氣系統（負壓風機）">排熱與換氣系統（負壓風機）</option>
+              <option value="環保空調／水簾降溫系統">環保空調／水簾降溫系統</option>
+              <option value="智能溫濕度環控整合">智能溫濕度環控整合</option>
+              <option value="其他／需要專人現場評估">其他／需要專人現場評估</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">需求說明 *</label>
+            <textarea id="message" name="需求說明" rows="5" placeholder="請簡述您的空間坪數、樓高、產業別或目前遇到的通風降溫問題..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%;">送出線上諮詢</button>
+          <p class="form-note">※ 送出後表單內容將由系統自動轉寄通知專人，我們會儘快與您聯繫。</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand">福站節能科技</div>
+          <p style="font-size:0.92rem; line-height:1.7;">專業的規劃 ＋ 正確的產品 ＝ 有效果的解決方案。專注於傳產工廠、科技半導體、倉儲物流與大型空間的整廠通風節能規劃。</p>
+        </div>
+        <div>
+          <h4>產品系列</h4>
+          <ul>
+            <li><a href="product-hvls.html">HVLS 工業大吊扇</a></li>
+            <li><a href="product-exhaust.html">高效能負壓排風機</a></li>
+            <li><a href="product-cooling.html">環保冷風機與水簾系統</a></li>
+            <li><a href="product-control.html">智能溫濕度聯動控制箱</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>網站導覽</h4>
+          <ul>
+            <li><a href="about.html">關於我們</a></li>
+            <li><a href="applications.html">應用場域</a></li>
+            <li><a href="solutions.html">解決方案</a></li>
+            <li><a href="products.html">產品系列</a></li>
+            <li><a href="contact.html">線上諮詢</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>聯絡我們</h4>
+          <ul>
+            <li>上海 +86-137-6471-3456</li>
+            <li>信箱：sales@enzo.com.tw</li>
+            <li><a href="https://fuzhan-tech.com/">fuzhan-tech.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        © 2026 福站節能科技 (fuzhan-tech.com). All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById('menuToggle');
+    const navLinks = document.getElementById('navLinks');
+    if (menuToggle && navLinks) {
+      menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('open');
+      });
+      navLinks.querySelectorAll('a').forEach(link => {
+        link.addEventListener('click', () => {
+          navLinks.classList.remove('open');
+        });
+      });
+    }
+  </script>
+  <script src="theme.js"></script>
+</body>
+</html>
