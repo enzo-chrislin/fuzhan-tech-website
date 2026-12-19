@@ -20,6 +20,8 @@ section,
 .combo-card,
 .sector-card,
 .prep-box,
+.channel-card,
+.service-areas-box,
 .cta-box,
 .formula-box,
 .filter-btn,
@@ -34,6 +36,7 @@ section,
 .nav-links {
   margin-left: auto;
   margin-right: 18px;
+  gap: 22px;
 }
 
 .nav-links a.active {
@@ -81,8 +84,8 @@ section,
 
 @media (max-width: 1100px) {
   .nav-links {
-    gap: 18px;
-    font-size: 0.92rem;
+    gap: 14px;
+    font-size: 0.9rem;
     margin-right: 12px;
   }
 }
@@ -182,6 +185,7 @@ html[data-theme="dark"] .company-card h3,
 html[data-theme="dark"] .combo-card h3,
 html[data-theme="dark"] .sector-top h3,
 html[data-theme="dark"] .prep-box h3,
+html[data-theme="dark"] .channel-card h3,
 html[data-theme="dark"] .form-box h2,
 html[data-theme="dark"] .formula-box {
   color: #EAF5F7;
@@ -201,6 +205,7 @@ html[data-theme="dark"] .company-card,
 html[data-theme="dark"] .combo-card,
 html[data-theme="dark"] .sector-card,
 html[data-theme="dark"] .prep-box,
+html[data-theme="dark"] .channel-card,
 html[data-theme="dark"] .formula-box {
   background: #152931;
   border-color: var(--border);
@@ -226,9 +231,14 @@ html[data-theme="dark"] .spec-table thead th {
   color: #EAF5F7;
 }
 
-html[data-theme="dark"] .card-icon {
+html[data-theme="dark"] .card-icon,
+html[data-theme="dark"] .channel-icon {
   background: rgba(62, 199, 205, 0.16);
   color: #EAF5F7;
+}
+
+html[data-theme="dark"] .channel-action:hover {
+  color: #7CE0E3;
 }
 
 /* Products & Filters */
@@ -276,6 +286,7 @@ html[data-theme="dark"] .app-pill {
 
 /* Contact & CTA */
 html[data-theme="dark"] .contact-info-box,
+html[data-theme="dark"] .service-areas-box,
 html[data-theme="dark"] .cta-box {
   background: linear-gradient(135deg, #102831 0%, #173A45 100%);
   border: 1px solid var(--border);
