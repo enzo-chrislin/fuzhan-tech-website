@@ -8,6 +8,17 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('fuzhan-theme');
+        var theme = (saved === 'dark' || saved === 'light')
+          ? saved
+          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
   <style>
 
     :root {
@@ -156,6 +167,7 @@
     .cta-box h2 { font-size: 1.65rem; margin-bottom: 12px; }
     .cta-box p { color: #D2E2E7; max-width: 600px; margin: 0 auto 24px; }
   </style>
+  <link rel="stylesheet" href="theme.css" />
 </head>
 <body>
   <!-- Header -->
@@ -165,12 +177,11 @@
         <div class="brand-logo"><span>FZ</span></div>
         <span>福站節能科技</span>
       </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">☰</button>
       <nav class="nav-links" id="navLinks">
         <a href="index.html#home">首頁</a>
         <a href="about.html">關於我們</a>
         <a href="index.html#applications">應用場域</a>
-        <a href="index.html#solutions">解決方案</a>
+        <a href="solutions.html">解決方案</a>
         <div class="nav-dropdown">
           <a href="index.html#products">產品系列 ▾</a>
           <div class="nav-dropdown-menu">
@@ -180,9 +191,15 @@
             <a href="product-control.html">智能溫濕度聯動控制箱</a>
           </div>
         </div>
-        <a href="index.html#news">新聞中心</a>
         <a href="index.html#contact" class="nav-cta">線上諮詢</a>
       </nav>
+      <div class="header-controls">
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換為夜晚模式" aria-pressed="false">
+          <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
+          <span class="theme-toggle-label">夜晚</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">☰</button>
+      </div>
     </div>
   </header>
 
@@ -297,8 +314,8 @@
           <h4>線上服務</h4>
           <ul>
             <li><a href="about.html">關於我們</a></li>
+            <li><a href="solutions.html">解決方案</a></li>
             <li><a href="index.html#contact">線上諮詢</a></li>
-            <li><a href="index.html#news">新聞中心</a></li>
             <li><a href="https://fuzhan-tech.com/">fuzhan-tech.com</a></li>
           </ul>
         </div>
@@ -330,5 +347,6 @@
       });
     }
   </script>
+  <script src="theme.js"></script>
 </body>
 </html>

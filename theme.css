@@ -1,0 +1,290 @@
+/* Day / Night Theme Toggle & Dark Mode Styles */
+
+body,
+header,
+footer,
+section,
+.card,
+.step-card,
+.product-card,
+.news-card,
+.metric-card,
+.form-box,
+.contact-info-box,
+.overview-box,
+.feature-card,
+.spec-table,
+.spec-table th,
+.spec-table td,
+.company-card,
+.combo-card,
+.cta-box,
+.formula-box,
+.filter-btn,
+.app-pill,
+.form-group input,
+.form-group select,
+.form-group textarea {
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Header Controls & Theme Toggle */
+.nav-links {
+  margin-left: auto;
+  margin-right: 18px;
+}
+
+.header-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+}
+
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 14px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  background: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-family: inherit;
+  font-size: 0.88rem;
+  font-weight: 500;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.theme-toggle:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(124, 224, 227, 0.65);
+}
+
+.theme-toggle:focus-visible {
+  outline: 2px solid #7CE0E3;
+  outline-offset: 2px;
+}
+
+.theme-toggle-icon {
+  font-size: 0.95rem;
+  line-height: 1;
+}
+
+@media (max-width: 1100px) {
+  .nav-links {
+    gap: 18px;
+    font-size: 0.92rem;
+    margin-right: 12px;
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-links {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .theme-toggle {
+    padding: 6px 12px;
+    font-size: 0.84rem;
+  }
+}
+
+/* Dark Mode Palette */
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --primary: #1B3B45;
+  --primary-light: #28525F;
+  --accent: #3EC7CD;
+  --accent-hover: #2FA4A9;
+  --bg-light: #112229;
+  --bg-white: #0B161B;
+  --text-dark: #E4EEF2;
+  --text-muted: #9BB4BE;
+  --border: #213C47;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+}
+
+html[data-theme="dark"] header {
+  background: rgba(9, 20, 25, 0.95);
+  border-bottom: 1px solid rgba(62, 199, 205, 0.16);
+}
+
+html[data-theme="dark"] .nav-dropdown-menu {
+  background: #0F232B;
+  border: 1px solid var(--border);
+}
+
+@media (max-width: 900px) {
+  html[data-theme="dark"] .nav-links {
+    background: #0D1E25;
+    border-top: 1px solid var(--border);
+  }
+}
+
+html[data-theme="dark"] .theme-toggle {
+  background: rgba(62, 199, 205, 0.16);
+  border-color: rgba(124, 224, 227, 0.4);
+  color: #E8F6F8;
+}
+
+html[data-theme="dark"] .theme-toggle:hover {
+  background: rgba(62, 199, 205, 0.28);
+}
+
+html[data-theme="dark"] .btn-primary,
+html[data-theme="dark"] .nav-cta {
+  background: #248F94;
+  color: #fff !important;
+}
+
+html[data-theme="dark"] .btn-primary:hover,
+html[data-theme="dark"] .nav-cta:hover {
+  background: #2FA4A9;
+}
+
+/* Hero Gradients in Dark Mode */
+html[data-theme="dark"] .hero {
+  background:
+    linear-gradient(120deg, rgba(7, 18, 22, 0.95) 0%, rgba(15, 36, 43, 0.88) 55%, rgba(18, 46, 54, 0.92) 100%),
+    radial-gradient(circle at 20% 30%, rgba(62, 199, 205, 0.28), transparent 55%),
+    radial-gradient(circle at 80% 70%, rgba(82, 183, 136, 0.22), transparent 50%),
+    #081418;
+}
+
+html[data-theme="dark"] .page-hero,
+html[data-theme="dark"] .product-hero {
+  background: linear-gradient(135deg, #09181E 0%, #12333D 60%, #1C5C63 100%);
+}
+
+/* Headings & Emphasized Text */
+html[data-theme="dark"] .section-head h2,
+html[data-theme="dark"] .about-text h2,
+html[data-theme="dark"] .about-text h3,
+html[data-theme="dark"] .metric-card strong,
+html[data-theme="dark"] .card h3,
+html[data-theme="dark"] .step-card h3,
+html[data-theme="dark"] .product-body h3,
+html[data-theme="dark"] .news-card h3,
+html[data-theme="dark"] .form-group label,
+html[data-theme="dark"] .detail-title,
+html[data-theme="dark"] .feature-card h3,
+html[data-theme="dark"] .company-card h3,
+html[data-theme="dark"] .combo-card h3,
+html[data-theme="dark"] .formula-box {
+  color: #EAF5F7;
+}
+
+/* Cards & Surfaces */
+html[data-theme="dark"] .card,
+html[data-theme="dark"] .step-card,
+html[data-theme="dark"] .product-card,
+html[data-theme="dark"] .news-card,
+html[data-theme="dark"] .metric-card,
+html[data-theme="dark"] .form-box,
+html[data-theme="dark"] .overview-box,
+html[data-theme="dark"] .feature-card,
+html[data-theme="dark"] .spec-table,
+html[data-theme="dark"] .company-card,
+html[data-theme="dark"] .combo-card,
+html[data-theme="dark"] .formula-box {
+  background: #152931;
+  border-color: var(--border);
+}
+
+html[data-theme="dark"] .combo-badge {
+  background: rgba(62, 199, 205, 0.18);
+  color: #7CE0E3;
+}
+
+html[data-theme="dark"] .combo-link {
+  background: rgba(62, 199, 205, 0.14);
+  color: #7CE0E3;
+}
+
+html[data-theme="dark"] .combo-link:hover {
+  background: #248F94;
+  color: #fff;
+}
+
+html[data-theme="dark"] .spec-table thead th {
+  background: #102831;
+  color: #EAF5F7;
+}
+
+html[data-theme="dark"] .card-icon {
+  background: rgba(62, 199, 205, 0.16);
+  color: #EAF5F7;
+}
+
+/* Products & Filters */
+html[data-theme="dark"] .filter-btn {
+  background: #152931;
+  color: #D7E7EC;
+  border-color: var(--border);
+}
+
+html[data-theme="dark"] .filter-btn.active,
+html[data-theme="dark"] .filter-btn:hover {
+  background: #248F94;
+  color: #fff;
+  border-color: #248F94;
+}
+
+html[data-theme="dark"] .product-thumb {
+  background: linear-gradient(135deg, #102B34 0%, #237A80 100%);
+}
+
+html[data-theme="dark"] .product-tag {
+  background: rgba(62, 199, 205, 0.18);
+  color: #7CE0E3;
+}
+
+html[data-theme="dark"] .product-link:hover {
+  color: #7CE0E3;
+}
+
+/* Spec Table & Pills */
+html[data-theme="dark"] .spec-table th {
+  background: #1B343E;
+  color: #EAF5F7;
+}
+
+html[data-theme="dark"] .spec-table td {
+  color: var(--text-dark);
+}
+
+html[data-theme="dark"] .app-pill {
+  background: rgba(62, 199, 205, 0.16);
+  color: #C7F3F5;
+  border: 1px solid rgba(62, 199, 205, 0.28);
+}
+
+/* Contact & CTA */
+html[data-theme="dark"] .contact-info-box,
+html[data-theme="dark"] .cta-box {
+  background: linear-gradient(135deg, #102831 0%, #173A45 100%);
+  border: 1px solid var(--border);
+}
+
+html[data-theme="dark"] .form-group input,
+html[data-theme="dark"] .form-group select,
+html[data-theme="dark"] .form-group textarea {
+  background: #0D1C22;
+  color: var(--text-dark);
+  border-color: var(--border);
+}
+
+html[data-theme="dark"] .form-group input::placeholder,
+html[data-theme="dark"] .form-group textarea::placeholder {
+  color: #718D98;
+}
+
+/* Footer */
+html[data-theme="dark"] footer {
+  background: #071115;
+  border-top: 1px solid var(--border);
+}
