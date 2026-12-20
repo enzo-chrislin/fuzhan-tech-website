@@ -1,4 +1,4 @@
-/* Day / Night Theme Toggle & Dark Mode Styles */
+/* Standard / Eye-Care Theme Toggle & Eye-Care Mode Styles */
 
 body,
 header,
@@ -151,211 +151,262 @@ section,
   }
 }
 
-/* Dark Mode Palette */
-html[data-theme="dark"] {
-  color-scheme: dark;
-  --primary: #1B3B45;
-  --primary-light: #28525F;
-  --accent: #3EC7CD;
-  --accent-hover: #2FA4A9;
-  --bg-light: #112229;
-  --bg-white: #0B161B;
-  --text-dark: #E4EEF2;
-  --text-muted: #9BB4BE;
-  --border: #213C47;
-  --shadow: 0 12px 32px rgba(0, 0, 0, 0.42);
+/* Eye-Care Mode Palette (Warm Sage Low-Blue-Light Reading Theme) */
+html[data-theme="eyecare"] {
+  color-scheme: light;
+  --primary: #224438;
+  --primary-light: #2E5B4B;
+  --accent: #2E7D67;
+  --accent-hover: #246653;
+  --bg-light: #E1EAE0;
+  --bg-white: #EBF1E7;
+  --text-dark: #223329;
+  --text-muted: #4C6054;
+  --border: #C7D6C3;
+  --shadow: 0 10px 26px rgba(34, 54, 42, 0.08);
 }
 
-html[data-theme="dark"] header {
-  background: rgba(9, 20, 25, 0.95);
-  border-bottom: 1px solid rgba(62, 199, 205, 0.16);
+html[data-theme="eyecare"] header {
+  background: rgba(30, 56, 47, 0.96);
+  border-bottom: 1px solid rgba(180, 223, 201, 0.22);
 }
 
-html[data-theme="dark"] .nav-dropdown-menu {
-  background: #0F232B;
-  border: 1px solid var(--border);
+html[data-theme="eyecare"] .brand-logo,
+html[data-theme="eyecare"] .footer-brand-logo {
+  background: #F5F8F2;
+}
+
+html[data-theme="eyecare"] .nav-links a:hover,
+html[data-theme="eyecare"] .nav-links a.active {
+  color: #B4DFC9;
+}
+
+html[data-theme="eyecare"] .nav-dropdown-menu {
+  background: #203F34;
+  border: 1px solid rgba(180, 223, 201, 0.2);
+}
+
+html[data-theme="eyecare"] .nav-dropdown-menu a:hover {
+  background: rgba(180, 223, 201, 0.18);
+  color: #D2F0DF;
 }
 
 @media (max-width: 900px) {
-  html[data-theme="dark"] .nav-links {
-    background: #0D1E25;
-    border-top: 1px solid var(--border);
+  html[data-theme="eyecare"] .nav-links {
+    background: #1E382F;
+    border-top: 1px solid rgba(180, 223, 201, 0.2);
   }
 }
 
-html[data-theme="dark"] .theme-toggle {
-  background: rgba(62, 199, 205, 0.16);
-  border-color: rgba(124, 224, 227, 0.4);
-  color: #E8F6F8;
+html[data-theme="eyecare"] .theme-toggle {
+  background: rgba(140, 205, 170, 0.22);
+  border-color: rgba(180, 223, 201, 0.55);
+  color: #F0F7F2;
 }
 
-html[data-theme="dark"] .theme-toggle:hover {
-  background: rgba(62, 199, 205, 0.28);
+html[data-theme="eyecare"] .theme-toggle:hover {
+  background: rgba(140, 205, 170, 0.34);
+  border-color: #B4DFC9;
 }
 
-html[data-theme="dark"] .btn-primary,
-html[data-theme="dark"] .nav-cta {
-  background: #248F94;
-  color: #fff !important;
+html[data-theme="eyecare"] .theme-toggle:focus-visible {
+  outline-color: #B4DFC9;
 }
 
-html[data-theme="dark"] .btn-primary:hover,
-html[data-theme="dark"] .nav-cta:hover {
-  background: #2FA4A9;
+html[data-theme="eyecare"] .btn-primary,
+html[data-theme="eyecare"] .nav-cta {
+  background: #2E7D67;
+  color: #F6FAF6 !important;
 }
 
-/* Hero Gradients in Dark Mode */
-html[data-theme="dark"] .hero {
+html[data-theme="eyecare"] .btn-primary:hover,
+html[data-theme="eyecare"] .nav-cta:hover {
+  background: #246653;
+}
+
+/* Hero Gradients in Eye-Care Mode */
+html[data-theme="eyecare"] .hero {
   background:
-    linear-gradient(120deg, rgba(7, 18, 22, 0.95) 0%, rgba(15, 36, 43, 0.88) 55%, rgba(18, 46, 54, 0.92) 100%),
-    radial-gradient(circle at 20% 30%, rgba(62, 199, 205, 0.28), transparent 55%),
-    radial-gradient(circle at 80% 70%, rgba(82, 183, 136, 0.22), transparent 50%),
-    #081418;
+    linear-gradient(125deg, rgba(25, 51, 42, 0.94) 0%, rgba(36, 74, 61, 0.88) 55%, rgba(44, 93, 77, 0.90) 100%),
+    radial-gradient(circle at 20% 30%, rgba(114, 178, 146, 0.28), transparent 55%),
+    radial-gradient(circle at 80% 70%, rgba(164, 198, 134, 0.22), transparent 50%),
+    #1C3A30;
+  color: #F0F5EE;
 }
 
-html[data-theme="dark"] .page-hero,
-html[data-theme="dark"] .product-hero {
-  background: linear-gradient(135deg, #09181E 0%, #12333D 60%, #1C5C63 100%);
+html[data-theme="eyecare"] .hero-badge {
+  background: rgba(155, 211, 182, 0.18);
+  border-color: rgba(188, 229, 206, 0.45);
+  color: #D5EFE0;
+}
+
+html[data-theme="eyecare"] .hero-formula {
+  color: #BCE5CE;
+}
+
+html[data-theme="eyecare"] .hero p {
+  color: #E3EDE5;
+}
+
+html[data-theme="eyecare"] .page-hero,
+html[data-theme="eyecare"] .product-hero {
+  background: linear-gradient(135deg, #1B382E 0%, #275243 60%, #346B58 100%);
+  color: #F0F5EE;
 }
 
 /* Headings & Emphasized Text */
-html[data-theme="dark"] .section-head h2,
-html[data-theme="dark"] .about-text h2,
-html[data-theme="dark"] .about-text h3,
-html[data-theme="dark"] .metric-card strong,
-html[data-theme="dark"] .card h3,
-html[data-theme="dark"] .step-card h3,
-html[data-theme="dark"] .product-body h3,
-html[data-theme="dark"] .news-card h3,
-html[data-theme="dark"] .form-group label,
-html[data-theme="dark"] .detail-title,
-html[data-theme="dark"] .feature-card h3,
-html[data-theme="dark"] .company-card h3,
-html[data-theme="dark"] .combo-card h3,
-html[data-theme="dark"] .sector-top h3,
-html[data-theme="dark"] .prep-box h3,
-html[data-theme="dark"] .channel-card h3,
-html[data-theme="dark"] .form-box h2,
-html[data-theme="dark"] .formula-box {
-  color: #EAF5F7;
+html[data-theme="eyecare"] .section-head h2,
+html[data-theme="eyecare"] .about-text h2,
+html[data-theme="eyecare"] .about-text h3,
+html[data-theme="eyecare"] .metric-card strong,
+html[data-theme="eyecare"] .card h3,
+html[data-theme="eyecare"] .step-card h3,
+html[data-theme="eyecare"] .product-body h3,
+html[data-theme="eyecare"] .news-card h3,
+html[data-theme="eyecare"] .form-group label,
+html[data-theme="eyecare"] .detail-title,
+html[data-theme="eyecare"] .feature-card h3,
+html[data-theme="eyecare"] .company-card h3,
+html[data-theme="eyecare"] .combo-card h3,
+html[data-theme="eyecare"] .sector-top h3,
+html[data-theme="eyecare"] .prep-box h3,
+html[data-theme="eyecare"] .channel-card h3,
+html[data-theme="eyecare"] .form-box h2,
+html[data-theme="eyecare"] .formula-box {
+  color: #1E3A2F;
 }
 
 /* Cards & Surfaces */
-html[data-theme="dark"] .card,
-html[data-theme="dark"] .step-card,
-html[data-theme="dark"] .product-card,
-html[data-theme="dark"] .news-card,
-html[data-theme="dark"] .metric-card,
-html[data-theme="dark"] .form-box,
-html[data-theme="dark"] .overview-box,
-html[data-theme="dark"] .feature-card,
-html[data-theme="dark"] .spec-table,
-html[data-theme="dark"] .company-card,
-html[data-theme="dark"] .combo-card,
-html[data-theme="dark"] .sector-card,
-html[data-theme="dark"] .prep-box,
-html[data-theme="dark"] .channel-card,
-html[data-theme="dark"] .formula-box {
-  background: #152931;
+html[data-theme="eyecare"] .card,
+html[data-theme="eyecare"] .step-card,
+html[data-theme="eyecare"] .product-card,
+html[data-theme="eyecare"] .news-card,
+html[data-theme="eyecare"] .metric-card,
+html[data-theme="eyecare"] .form-box,
+html[data-theme="eyecare"] .overview-box,
+html[data-theme="eyecare"] .feature-card,
+html[data-theme="eyecare"] .spec-table,
+html[data-theme="eyecare"] .company-card,
+html[data-theme="eyecare"] .combo-card,
+html[data-theme="eyecare"] .sector-card,
+html[data-theme="eyecare"] .prep-box,
+html[data-theme="eyecare"] .channel-card,
+html[data-theme="eyecare"] .formula-box {
+  background: #F3F7EF;
   border-color: var(--border);
 }
 
-html[data-theme="dark"] .combo-badge {
-  background: rgba(62, 199, 205, 0.18);
-  color: #7CE0E3;
+html[data-theme="eyecare"] .combo-badge {
+  background: rgba(46, 125, 103, 0.14);
+  color: #246653;
 }
 
-html[data-theme="dark"] .combo-link {
-  background: rgba(62, 199, 205, 0.14);
-  color: #7CE0E3;
+html[data-theme="eyecare"] .combo-link {
+  background: rgba(46, 125, 103, 0.12);
+  color: #224438;
 }
 
-html[data-theme="dark"] .combo-link:hover {
-  background: #248F94;
-  color: #fff;
+html[data-theme="eyecare"] .combo-link:hover {
+  background: #2E7D67;
+  color: #F6FAF6;
 }
 
-html[data-theme="dark"] .spec-table thead th {
-  background: #102831;
-  color: #EAF5F7;
+html[data-theme="eyecare"] .spec-table thead th {
+  background: #23473A;
+  color: #F2F7F2;
 }
 
-html[data-theme="dark"] .card-icon,
-html[data-theme="dark"] .channel-icon {
-  background: rgba(62, 199, 205, 0.16);
-  color: #EAF5F7;
+html[data-theme="eyecare"] .card-icon,
+html[data-theme="eyecare"] .channel-icon {
+  background: rgba(46, 125, 103, 0.14);
+  color: #224438;
 }
 
-html[data-theme="dark"] .channel-action:hover {
-  color: #7CE0E3;
+html[data-theme="eyecare"] .channel-action:hover {
+  color: #246653;
 }
 
 /* Products & Filters */
-html[data-theme="dark"] .filter-btn {
-  background: #152931;
-  color: #D7E7EC;
+html[data-theme="eyecare"] .filter-btn {
+  background: #F3F7EF;
+  color: #223329;
   border-color: var(--border);
 }
 
-html[data-theme="dark"] .filter-btn.active,
-html[data-theme="dark"] .filter-btn:hover {
-  background: #248F94;
-  color: #fff;
-  border-color: #248F94;
+html[data-theme="eyecare"] .filter-btn.active,
+html[data-theme="eyecare"] .filter-btn:hover {
+  background: #2E7D67;
+  color: #F6FAF6;
+  border-color: #2E7D67;
 }
 
-html[data-theme="dark"] .product-thumb {
-  background: linear-gradient(135deg, #102B34 0%, #237A80 100%);
+html[data-theme="eyecare"] .product-thumb {
+  background: linear-gradient(135deg, #224438 0%, #3B7D67 100%);
+  color: #F3F7F2;
 }
 
-html[data-theme="dark"] .product-tag {
-  background: rgba(62, 199, 205, 0.18);
-  color: #7CE0E3;
+html[data-theme="eyecare"] .product-tag {
+  background: rgba(46, 125, 103, 0.14);
+  color: #246653;
 }
 
-html[data-theme="dark"] .product-link:hover {
-  color: #7CE0E3;
+html[data-theme="eyecare"] .product-link:hover {
+  color: #1E3A2F;
 }
 
 /* Spec Table & Pills */
-html[data-theme="dark"] .spec-table th {
-  background: #1B343E;
-  color: #EAF5F7;
+html[data-theme="eyecare"] .spec-table th {
+  background: #E4EDE1;
+  color: #1E3A2F;
 }
 
-html[data-theme="dark"] .spec-table td {
+html[data-theme="eyecare"] .spec-table td {
   color: var(--text-dark);
 }
 
-html[data-theme="dark"] .app-pill {
-  background: rgba(62, 199, 205, 0.16);
-  color: #C7F3F5;
-  border: 1px solid rgba(62, 199, 205, 0.28);
+html[data-theme="eyecare"] .app-pill {
+  background: rgba(46, 125, 103, 0.12);
+  color: #224438;
+  border: 1px solid rgba(46, 125, 103, 0.28);
 }
 
 /* Contact & CTA */
-html[data-theme="dark"] .contact-info-box,
-html[data-theme="dark"] .service-areas-box,
-html[data-theme="dark"] .cta-box {
-  background: linear-gradient(135deg, #102831 0%, #173A45 100%);
-  border: 1px solid var(--border);
+html[data-theme="eyecare"] .contact-info-box,
+html[data-theme="eyecare"] .service-areas-box,
+html[data-theme="eyecare"] .cta-box {
+  background: linear-gradient(135deg, #1F3D34 0%, #2C5648 100%);
+  border: 1px solid rgba(180, 223, 201, 0.22);
+  color: #EFF5EE;
 }
 
-html[data-theme="dark"] .form-group input,
-html[data-theme="dark"] .form-group select,
-html[data-theme="dark"] .form-group textarea {
-  background: #0D1C22;
+html[data-theme="eyecare"] .info-item strong {
+  color: #BCE5CE;
+}
+
+html[data-theme="eyecare"] .form-group input,
+html[data-theme="eyecare"] .form-group select,
+html[data-theme="eyecare"] .form-group textarea {
+  background: #F7FAF4;
   color: var(--text-dark);
-  border-color: var(--border);
+  border-color: #BCCDB8;
 }
 
-html[data-theme="dark"] .form-group input::placeholder,
-html[data-theme="dark"] .form-group textarea::placeholder {
-  color: #718D98;
+html[data-theme="eyecare"] .form-group input::placeholder,
+html[data-theme="eyecare"] .form-group textarea::placeholder {
+  color: #6B7F72;
 }
 
 /* Footer */
-html[data-theme="dark"] footer {
-  background: #071115;
-  border-top: 1px solid var(--border);
+html[data-theme="eyecare"] footer {
+  background: #182E26;
+  color: #D4E2DA;
+  border-top: 1px solid rgba(180, 223, 201, 0.18);
+}
+
+html[data-theme="eyecare"] footer a:hover {
+  color: #B4DFC9;
+}
+
+html[data-theme="eyecare"] .footer-bottom {
+  color: #A4BAB0;
 }

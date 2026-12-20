@@ -20,9 +20,7 @@
     (function () {
       try {
         var saved = localStorage.getItem('fuzhan-theme');
-        var theme = (saved === 'dark' || saved === 'light')
-          ? saved
-          : (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        var theme = (saved === 'eyecare' || saved === 'dark') ? 'eyecare' : 'light';
         document.documentElement.setAttribute('data-theme', theme);
       } catch (e) {}
     })();
@@ -216,9 +214,9 @@
         <a href="contact.html" class="nav-cta">線上諮詢</a>
       </nav>
       <div class="header-controls">
-        <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換為夜晚模式" aria-pressed="false">
-          <span class="theme-toggle-icon" aria-hidden="true">🌙</span>
-          <span class="theme-toggle-label">夜晚</span>
+        <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換為護眼模式" aria-pressed="false">
+          <span class="theme-toggle-icon" aria-hidden="true">🌿</span>
+          <span class="theme-toggle-label">護眼</span>
         </button>
         <button class="menu-toggle" id="menuToggle" aria-label="開啟選單">☰</button>
       </div>
