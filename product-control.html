@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>溫濕度聯動控制箱 | 產品系列 - 福站節能科技</title>
   <meta name="description" content="支援自動感測溫濕度並調節風扇轉速與水簾啟停，進一步節省人力管理與電力成本。" />
+  <meta property="og:image" content="https://fuzhan-tech.com/logo.png" />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="apple-touch-icon" href="favicon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
@@ -60,12 +63,13 @@
     .nav-wrap { display: flex; align-items: center; justify-content: space-between; height: 76px; }
     .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.25rem; letter-spacing: 0.04em; }
     .brand-logo {
-      width: 38px; height: 38px; border-radius: 8px;
-      background: linear-gradient(135deg, #4CC9F0 0%, #2FA4A9 50%, #52B788 100%);
-      display: grid; place-items: center; font-weight: 900; font-size: 1rem; color: #0F252C;
-      transform: rotate(45deg);
+      width: 44px; height: 44px; border-radius: 10px;
+      background: #fff;
+      display: inline-flex; align-items: center; justify-content: center;
+      overflow: hidden; flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
     }
-    .brand-logo span { transform: rotate(-45deg); }
+    .brand-logo img { width: 128%; height: 128%; max-width: none; object-fit: contain; display: block; }
     .nav-links { display: flex; align-items: center; gap: 28px; font-size: 0.96rem; font-weight: 500; }
     .nav-links a { position: relative; padding: 6px 0; transition: color 0.2s; }
     .nav-links a:hover { color: #7CE0E3; }
@@ -174,7 +178,7 @@
   <header>
     <div class="container nav-wrap">
       <a href="index.html" class="brand">
-        <div class="brand-logo"><span>FZ</span></div>
+        <div class="brand-logo"><img src="logo.png" alt="福站節能科技 Logo" /></div>
         <span>福站節能科技</span>
       </a>
       <nav class="nav-links" id="navLinks">
@@ -299,7 +303,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <div class="footer-brand">福站節能科技</div>
+          <div class="footer-brand"><span class="footer-brand-logo"><img src="logo.png" alt="福站節能科技 Logo" /></span><span>福站節能科技</span></div>
           <p style="font-size:0.92rem; line-height:1.7;">專業的規劃 ＋ 正確的產品 ＝ 有效果的解決方案。專注於工廠車間、倉儲、溫室、畜牧場域與活動會場的整廠通風節能規劃。</p>
         </div>
         <div>

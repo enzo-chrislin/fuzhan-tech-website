@@ -33,6 +33,55 @@ section,
 }
 
 /* Header Controls & Theme Toggle */
+.brand-logo {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  background: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+  transform: none;
+}
+
+.brand-logo img {
+  width: 128%;
+  height: 128%;
+  max-width: none;
+  object-fit: contain;
+  display: block;
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-brand-logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.22);
+}
+
+.footer-brand-logo img {
+  width: 128%;
+  height: 128%;
+  max-width: none;
+  object-fit: contain;
+  display: block;
+}
+
 .nav-links {
   margin-left: auto;
   margin-right: 18px;
